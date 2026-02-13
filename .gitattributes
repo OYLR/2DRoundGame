@@ -869,7 +869,3 @@ dsymutil filter=lfs diff=lfs merge=binary -text
 *.mp3 filter=lfs diff=lfs merge=binary -text
 *.PNG filter=lfs diff=lfs merge=binary -text
 
-
-2DFrameworkGame/ProjectSettings/NetworkManager.asset -filter -diff -merge text
-2DFrameworkGame/ProjectSettings/URPProjectSettings.asset -filter -diff -merge text
-2DFrameworkGame/ProjectSettings/XRSettings.asset -filter -diff -merge text
