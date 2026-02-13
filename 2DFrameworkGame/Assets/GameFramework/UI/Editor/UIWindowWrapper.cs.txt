@@ -1,0 +1,12 @@
+using UnityEngine;
+using GameFramework;
+using GameFramework.UI;
+
+namespace GameLogic.UI
+{
+    [UIWindowResourceInfo("#SCRIPTNAME#.prefab")]
+    public class #SCRIPTNAME#Wrapper : UIWindowWrapper<#SCRIPTNAME#Wrapper>
+    {
+
+    }
+}

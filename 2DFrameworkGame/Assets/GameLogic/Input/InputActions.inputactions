@@ -1,0 +1,34 @@
+{
+    "name": "InputActions",
+    "maps": [
+        {
+            "name": "Battle",
+            "id": "49c5e38a-7171-4c86-846f-a1f68a11b9b9",
+            "actions": [
+                {
+                    "name": "Back",
+                    "type": "Button",
+                    "id": "ffd2285e-3f47-418f-9a2d-ca80401af4d2",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "303c7c25-4efe-4f7e-aec2-4d57b5bc871a",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Back",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

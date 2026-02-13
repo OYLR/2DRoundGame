@@ -1,0 +1,15 @@
+FMODEventMapper	.txt	
+Resources	.txt	
+Character1	.prefab	Character/
+Character2	.prefab	Character/
+Character3	.prefab	Character/
+battle_tbmission	.bytes	Config/
+buff_tbbuff	.bytes	Config/
+character_tbcharacterlevelskills	.bytes	Config/
+character_tbcharacterlevelstats	.bytes	Config/
+equipment_tbequipment	.bytes	Config/
+item_tbitem	.bytes	Config/
+skill_tbskill	.bytes	Config/
+map1	.prefab	map/
+UIBattleActionSkillWidget	.prefab	UI/BattleAction/
+UIBattleActionWindow	.prefab	UI/BattleAction/
